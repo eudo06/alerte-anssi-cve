@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="630" viewBox="0 0 980 630">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.title { font-size: 22px; font-weight: 700; }
+.subtitle { font-size: 12px; fill: #667085; }
+.axis { stroke: #d0d5dd; stroke-width: 1; }
+.tick { font-size: 11px; fill: #667085; }
+.label { font-size: 12px; }
+.value { font-size: 12px; font-weight: 700; }
+</style>
+<text x="32" y="36" class="title">Top CWE</text>
+<text x="32" y="58" class="subtitle">Classement par nombre de CVE uniques, regroupé par code CWE</text>
+<text x="416" y="106" class="label" text-anchor="end">CWE-416 - CWE-416 Use After Free</text>
+<rect x="430" y="88" width="455.0" height="26" rx="3" fill="#7c3aed"/>
+<text x="893.0" y="106" class="value">1 969</text>
+<text x="416" y="141" class="label" text-anchor="end">CWE-20 - CWE-20 Improper Input Validation</text>
+<rect x="430" y="123" width="235.0" height="26" rx="3" fill="#7c3aed"/>
+<text x="673.0101574403251" y="141" class="value">1 017</text>
+<text x="416" y="176" class="label" text-anchor="end">CWE-125 - CWE-125 Out-of-bounds Read</text>
+<rect x="430" y="158" width="225.5" height="26" rx="3" fill="#7c3aed"/>
+<text x="663.5358049771457" y="176" class="value">976</text>
+<text x="416" y="211" class="label" text-anchor="end">CWE-79 - CWE-79: Improper Neutralization of Inp...</text>
+<rect x="430" y="193" width="212.1" height="26" rx="3" fill="#7c3aed"/>
+<text x="650.133062468258" y="211" class="value">918</text>
+<text x="416" y="246" class="label" text-anchor="end">CWE-122 - CWE-122: Heap-based Buffer Overflow</text>
+<rect x="430" y="228" width="190.6" height="26" rx="3" fill="#7c3aed"/>
+<text x="628.6424581005587" y="246" class="value">825</text>
+<text x="416" y="281" class="label" text-anchor="end">CWE-284 - CWE-284 Improper Access Control</text>
+<rect x="430" y="263" width="183.5" height="26" rx="3" fill="#7c3aed"/>
+<text x="621.4789233113255" y="281" class="value">794</text>
+<text x="416" y="316" class="label" text-anchor="end">CWE-787 - CWE-787 Out-of-bounds Write</text>
+<rect x="430" y="298" width="160.1" height="26" rx="3" fill="#7c3aed"/>
+<text x="598.1396648044692" y="316" class="value">693</text>
+<text x="416" y="351" class="label" text-anchor="end">CWE-476 - CWE-476 NULL Pointer Dereference</text>
+<rect x="430" y="333" width="142.8" height="26" rx="3" fill="#7c3aed"/>
+<text x="580.808532249873" y="351" class="value">618</text>
+<text x="416" y="386" class="label" text-anchor="end">CWE-400 - CWE-400 Uncontrolled Resource Consump...</text>
+<rect x="430" y="368" width="141.4" height="26" rx="3" fill="#7c3aed"/>
+<text x="579.4220416455053" y="386" class="value">612</text>
+<text x="416" y="421" class="label" text-anchor="end">CWE-200 - CWE-200 Exposure of Sensitive Informa...</text>
+<rect x="430" y="403" width="123.4" height="26" rx="3" fill="#7c3aed"/>
+<text x="561.3976637887253" y="421" class="value">534</text>
+<text x="416" y="456" class="label" text-anchor="end">CWE-22 - CWE-22 Improper Limitation of a Pathna...</text>
+<rect x="430" y="438" width="88.0" height="26" rx="3" fill="#7c3aed"/>
+<text x="526.0421533773489" y="456" class="value">381</text>
+<text x="416" y="491" class="label" text-anchor="end">CWE-770 - CWE-770 Allocation of Resources Witho...</text>
+<rect x="430" y="473" width="83.2" height="26" rx="3" fill="#7c3aed"/>
+<text x="521.1894362620619" y="491" class="value">360</text>
+<text x="416" y="526" class="label" text-anchor="end">CWE-190 - CWE-190: Integer Overflow or Wraparou...</text>
+<rect x="430" y="508" width="80.9" height="26" rx="3" fill="#7c3aed"/>
+<text x="518.8786185881158" y="526" class="value">350</text>
+<text x="416" y="561" class="label" text-anchor="end">CWE-862 - CWE-862: Missing Authorization</text>
+<rect x="430" y="543" width="80.6" height="26" rx="3" fill="#7c3aed"/>
+<text x="518.6475368207211" y="561" class="value">349</text>
+<text x="416" y="596" class="label" text-anchor="end">CWE-863 - CWE-863 Incorrect Authorization</text>
+<rect x="430" y="578" width="76.5" height="26" rx="3" fill="#7c3aed"/>
+<text x="514.488065007618" y="596" class="value">331</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="525" viewBox="0 0 980 525">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.title { font-size: 22px; font-weight: 700; }
+.subtitle { font-size: 12px; fill: #667085; }
+.axis { stroke: #d0d5dd; stroke-width: 1; }
+.tick { font-size: 11px; fill: #667085; }
+.label { font-size: 12px; }
+.value { font-size: 12px; font-weight: 700; }
+</style>
+<text x="32" y="36" class="title">Top alertes prioritaires</text>
+<text x="32" y="58" class="subtitle">Score combine CVSS, EPSS et type de bulletin</text>
+<text x="296" y="106" class="label" text-anchor="end">CVE-2025-24813 (Apache / OpenSSL)</text>
+<rect x="310" y="88" width="575.0" height="26" rx="3" fill="#7c3aed"/>
+<text x="893.0" y="106" class="value">95</text>
+<text x="296" y="141" class="label" text-anchor="end">CVE-2025-24813 (Microsoft)</text>
+<rect x="310" y="123" width="575.0" height="26" rx="3" fill="#7c3aed"/>
+<text x="893.0" y="141" class="value">95</text>
+<text x="296" y="176" class="label" text-anchor="end">CVE-2017-17485 (Apache / OpenSSL)</text>
+<rect x="310" y="158" width="555.5" height="26" rx="3" fill="#7c3aed"/>
+<text x="873.5207785376118" y="176" class="value">92</text>
+<text x="296" y="211" class="label" text-anchor="end">CVE-2017-17485 (VMware)</text>
+<rect x="310" y="193" width="555.5" height="26" rx="3" fill="#7c3aed"/>
+<text x="873.5207785376118" y="211" class="value">92</text>
+<text x="296" y="246" class="label" text-anchor="end">CVE-2024-50379 (Apache / OpenSSL)</text>
+<rect x="310" y="228" width="554.8" height="26" rx="3" fill="#7c3aed"/>
+<text x="872.7948448185166" y="246" class="value">92</text>
+<text x="296" y="281" class="label" text-anchor="end">CVE-2026-1281 (Ivanti)</text>
+<rect x="310" y="263" width="548.4" height="26" rx="3" fill="#7c3aed"/>
+<text x="866.4429247764334" y="281" class="value">91</text>
+<text x="296" y="316" class="label" text-anchor="end">CVE-2026-1340 (Ivanti)</text>
+<rect x="310" y="298" width="483.7" height="26" rx="3" fill="#7c3aed"/>
+<text x="801.713834823777" y="316" class="value">80</text>
+<text x="296" y="351" class="label" text-anchor="end">CVE-2022-1471 (VMware)</text>
+<rect x="310" y="333" width="473.1" height="26" rx="3" fill="#7c3aed"/>
+<text x="791.0668069437138" y="351" class="value">78</text>
+<text x="296" y="386" class="label" text-anchor="end">CVE-2026-34197 (Apache / OpenSSL)</text>
+<rect x="310" y="368" width="464.7" height="26" rx="3" fill="#7c3aed"/>
+<text x="782.6580746975276" y="386" class="value">77</text>
+<text x="296" y="421" class="label" text-anchor="end">CVE-2023-2640 (Linux)</text>
+<rect x="310" y="403" width="456.5" height="26" rx="3" fill="#7c3aed"/>
+<text x="774.4913203577064" y="421" class="value">75</text>
+<text x="296" y="456" class="label" text-anchor="end">CVE-2019-17558 (Apache / OpenSSL)</text>
+<rect x="310" y="438" width="452.6" height="26" rx="3" fill="#7c3aed"/>
+<text x="770.5591793792742" y="456" class="value">75</text>
+<text x="296" y="491" class="label" text-anchor="end">CVE-2019-17558 (VMware)</text>
+<rect x="310" y="473" width="452.6" height="26" rx="3" fill="#7c3aed"/>
+<text x="770.5591793792742" y="491" class="value">75</text>
+</svg>

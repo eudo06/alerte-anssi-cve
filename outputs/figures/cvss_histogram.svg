@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="430" viewBox="0 0 980 430">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.title { font-size: 22px; font-weight: 700; }
+.subtitle { font-size: 12px; fill: #667085; }
+.axis { stroke: #d0d5dd; stroke-width: 1; }
+.tick { font-size: 11px; fill: #667085; }
+.label { font-size: 12px; }
+.value { font-size: 12px; font-weight: 700; }
+</style>
+<text x="32" y="36" class="title">Distribution des scores CVSS</text>
+<text x="32" y="58" class="subtitle">Scores entre 0 et 10 pour les lignes enrichies</text>
+<line x1="70" y1="368" x2="945" y2="368" class="axis"/>
+<line x1="70" y1="85" x2="70" y2="368" class="axis"/>
+<rect x="70.0" y="367.6" width="40.8" height="0.4" fill="#d92d20"/>
+<rect x="113.8" y="368.0" width="40.8" height="0.0" fill="#d92d20"/>
+<rect x="157.5" y="367.0" width="40.8" height="1.0" fill="#d92d20"/>
+<rect x="201.2" y="366.4" width="40.8" height="1.6" fill="#d92d20"/>
+<rect x="245.0" y="360.2" width="40.8" height="7.8" fill="#d92d20"/>
+<rect x="288.8" y="357.8" width="40.8" height="10.2" fill="#d92d20"/>
+<rect x="332.5" y="348.6" width="40.8" height="19.4" fill="#d92d20"/>
+<rect x="376.2" y="347.4" width="40.8" height="20.6" fill="#d92d20"/>
+<rect x="420.0" y="309.8" width="40.8" height="58.2" fill="#d92d20"/>
+<rect x="463.8" y="317.2" width="40.8" height="50.8" fill="#d92d20"/>
+<rect x="507.5" y="282.0" width="40.8" height="86.0" fill="#d92d20"/>
+<rect x="551.2" y="229.8" width="40.8" height="138.2" fill="#d92d20"/>
+<rect x="595.0" y="315.3" width="40.8" height="52.7" fill="#d92d20"/>
+<rect x="638.8" y="265.7" width="40.8" height="102.3" fill="#d92d20"/>
+<rect x="682.5" y="293.5" width="40.8" height="74.5" fill="#d92d20"/>
+<rect x="726.2" y="85.0" width="40.8" height="283.0" fill="#d92d20"/>
+<rect x="770.0" y="313.6" width="40.8" height="54.4" fill="#d92d20"/>
+<rect x="813.8" y="275.1" width="40.8" height="92.9" fill="#d92d20"/>
+<rect x="857.5" y="347.4" width="40.8" height="20.6" fill="#d92d20"/>
+<rect x="901.2" y="325.3" width="40.8" height="42.7" fill="#d92d20"/>
+<text x="70.0" y="396" class="tick" text-anchor="middle">0.0</text>
+<text x="245.0" y="396" class="tick" text-anchor="middle">2.0</text>
+<text x="420.0" y="396" class="tick" text-anchor="middle">4.0</text>
+<text x="595.0" y="396" class="tick" text-anchor="middle">6.0</text>
+<text x="770.0" y="396" class="tick" text-anchor="middle">8.0</text>
+<text x="945.0" y="396" class="tick" text-anchor="middle">10.0</text>
+<text x="60" y="90" class="tick" text-anchor="end">12 211</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="460" viewBox="0 0 1100 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.title { font-size: 22px; font-weight: 700; }
+.subtitle { font-size: 12px; fill: #667085; }
+.axis { stroke: #d0d5dd; stroke-width: 1; }
+.tick { font-size: 11px; fill: #667085; }
+.label { font-size: 12px; }
+.value { font-size: 12px; font-weight: 700; }
+</style>
+<text x="32" y="36" class="title">Évolution temporelle des vulnérabilités</text>
+<text x="32" y="58" class="subtitle">Nombre de lignes bulletin/CVE par mois de publication</text>
+<line x1="78" y1="390" x2="1060" y2="390" class="axis"/>
+<line x1="78" y1="90" x2="78" y2="390" class="axis"/>
+<polyline points="78.0,389.9 94.6,389.6 111.3,389.9 127.9,389.3 144.6,389.8 161.2,389.9 177.9,389.9 194.5,389.8 211.2,390.0 227.8,389.9 244.4,390.0 261.1,390.0 277.7,390.0 294.4,389.9 311.0,390.0 327.7,389.9 344.3,389.9 360.9,389.9 377.6,365.3 394.2,363.2 410.9,352.7 427.5,366.8 444.2,363.1 460.8,355.2 477.5,356.8 494.1,360.4 510.7,363.2 527.4,358.5 544.0,363.3 560.7,358.6 577.3,366.9 594.0,351.4 610.6,348.5 627.3,348.0 643.9,307.0 660.5,300.3 677.2,284.7 693.8,255.5 710.5,283.8 727.1,322.1 743.8,304.3 760.4,307.5 777.1,281.3 793.7,312.9 810.3,294.9 827.0,260.6 843.6,313.2 860.3,316.0 876.9,259.8 893.6,276.5 910.2,276.2 926.8,237.0 943.5,213.5 960.1,246.2 976.8,319.1 993.4,117.3 1010.1,90.0 1026.7,260.3 1043.4,230.9 1060.0,333.1" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="78.0" cy="389.9" r="2.2" fill="#2563eb"/>
+<circle cx="94.6" cy="389.6" r="2.2" fill="#2563eb"/>
+<circle cx="111.3" cy="389.9" r="2.2" fill="#2563eb"/>
+<circle cx="127.9" cy="389.3" r="2.2" fill="#2563eb"/>
+<circle cx="144.6" cy="389.8" r="2.2" fill="#2563eb"/>
+<circle cx="161.2" cy="389.9" r="2.2" fill="#2563eb"/>
+<circle cx="177.9" cy="389.9" r="2.2" fill="#2563eb"/>
+<circle cx="194.5" cy="389.8" r="2.2" fill="#2563eb"/>
+<circle cx="211.2" cy="390.0" r="2.2" fill="#2563eb"/>
+<circle cx="227.8" cy="389.9" r="2.2" fill="#2563eb"/>
+<circle cx="244.4" cy="390.0" r="2.2" fill="#2563eb"/>
+<circle cx="261.1" cy="390.0" r="2.2" fill="#2563eb"/>
+<circle cx="277.7" cy="390.0" r="2.2" fill="#2563eb"/>
+<circle cx="294.4" cy="389.9" r="2.2" fill="#2563eb"/>
+<circle cx="311.0" cy="390.0" r="2.2" fill="#2563eb"/>
+<circle cx="327.7" cy="389.9" r="2.2" fill="#2563eb"/>
+<circle cx="344.3" cy="389.9" r="2.2" fill="#2563eb"/>
+<circle cx="360.9" cy="389.9" r="2.2" fill="#2563eb"/>
+<circle cx="377.6" cy="365.3" r="2.2" fill="#2563eb"/>
+<circle cx="394.2" cy="363.2" r="2.2" fill="#2563eb"/>
+<circle cx="410.9" cy="352.7" r="2.2" fill="#2563eb"/>
+<circle cx="427.5" cy="366.8" r="2.2" fill="#2563eb"/>
+<circle cx="444.2" cy="363.1" r="2.2" fill="#2563eb"/>
+<circle cx="460.8" cy="355.2" r="2.2" fill="#2563eb"/>
+<circle cx="477.5" cy="356.8" r="2.2" fill="#2563eb"/>
+<circle cx="494.1" cy="360.4" r="2.2" fill="#2563eb"/>
+<circle cx="510.7" cy="363.2" r="2.2" fill="#2563eb"/>
+<circle cx="527.4" cy="358.5" r="2.2" fill="#2563eb"/>
+<circle cx="544.0" cy="363.3" r="2.2" fill="#2563eb"/>
+<circle cx="560.7" cy="358.6" r="2.2" fill="#2563eb"/>
+<circle cx="577.3" cy="366.9" r="2.2" fill="#2563eb"/>
+<circle cx="594.0" cy="351.4" r="2.2" fill="#2563eb"/>
+<circle cx="610.6" cy="348.5" r="2.2" fill="#2563eb"/>
+<circle cx="627.3" cy="348.0" r="2.2" fill="#2563eb"/>
+<circle cx="643.9" cy="307.0" r="2.2" fill="#2563eb"/>
+<circle cx="660.5" cy="300.3" r="2.2" fill="#2563eb"/>
+<circle cx="677.2" cy="284.7" r="2.2" fill="#2563eb"/>
+<circle cx="693.8" cy="255.5" r="2.2" fill="#2563eb"/>
+<circle cx="710.5" cy="283.8" r="2.2" fill="#2563eb"/>
+<circle cx="727.1" cy="322.1" r="2.2" fill="#2563eb"/>
+<circle cx="743.8" cy="304.3" r="2.2" fill="#2563eb"/>
+<circle cx="760.4" cy="307.5" r="2.2" fill="#2563eb"/>
+<circle cx="777.1" cy="281.3" r="2.2" fill="#2563eb"/>
+<circle cx="793.7" cy="312.9" r="2.2" fill="#2563eb"/>
+<circle cx="810.3" cy="294.9" r="2.2" fill="#2563eb"/>
+<circle cx="827.0" cy="260.6" r="2.2" fill="#2563eb"/>
+<circle cx="843.6" cy="313.2" r="2.2" fill="#2563eb"/>
+<circle cx="860.3" cy="316.0" r="2.2" fill="#2563eb"/>
+<circle cx="876.9" cy="259.8" r="2.2" fill="#2563eb"/>
+<circle cx="893.6" cy="276.5" r="2.2" fill="#2563eb"/>
+<circle cx="910.2" cy="276.2" r="2.2" fill="#2563eb"/>
+<circle cx="926.8" cy="237.0" r="2.2" fill="#2563eb"/>
+<circle cx="943.5" cy="213.5" r="2.2" fill="#2563eb"/>
+<circle cx="960.1" cy="246.2" r="2.2" fill="#2563eb"/>
+<circle cx="976.8" cy="319.1" r="2.2" fill="#2563eb"/>
+<circle cx="993.4" cy="117.3" r="2.2" fill="#2563eb"/>
+<circle cx="1010.1" cy="90.0" r="2.2" fill="#2563eb"/>
+<circle cx="1026.7" cy="260.3" r="2.2" fill="#2563eb"/>
+<circle cx="1043.4" cy="230.9" r="2.2" fill="#2563eb"/>
+<circle cx="1060.0" cy="333.1" r="2.2" fill="#2563eb"/>
+<text x="78.0" y="418" class="tick" text-anchor="middle">2021-02</text>
+<text x="177.9" y="418" class="tick" text-anchor="middle">2021-08</text>
+<text x="277.7" y="418" class="tick" text-anchor="middle">2022-04</text>
+<text x="377.6" y="418" class="tick" text-anchor="middle">2023-01</text>
+<text x="477.5" y="418" class="tick" text-anchor="middle">2023-07</text>
+<text x="577.3" y="418" class="tick" text-anchor="middle">2024-01</text>
+<text x="677.2" y="418" class="tick" text-anchor="middle">2024-07</text>
+<text x="777.1" y="418" class="tick" text-anchor="middle">2025-01</text>
+<text x="876.9" y="418" class="tick" text-anchor="middle">2025-07</text>
+<text x="976.8" y="418" class="tick" text-anchor="middle">2026-01</text>
+<text x="68" y="95" class="tick" text-anchor="end">10 389</text>
+</svg>

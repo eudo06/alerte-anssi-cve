@@ -1,0 +1,29 @@
+{
+  "rows": 125936,
+  "unique_cves": 37287,
+  "unique_bulletins": 3915,
+  "date_min": "2021-02-02",
+  "date_max": "2026-06-09",
+  "cvss_coverage": 0.38283731419133527,
+  "epss_coverage": 0.9912018803201627,
+  "cwe_coverage": 0.34748602464744,
+  "critical_unique_cves": 1583,
+  "high_epss_unique_cves": 292,
+  "critical_and_high_epss_unique_cves": 120,
+  "top_vendor": {
+    "vendor": "Linux",
+    "cve_uniques": 10149,
+    "occurrences": 74925
+  },
+  "top_product": {
+    "produit": "Linux",
+    "cve_uniques": 10064,
+    "occurrences": 73812
+  },
+  "top_cwe": {
+    "cwe": "CWE-416",
+    "cve_uniques": 1969,
+    "description": "CWE-416 Use After Free",
+    "cwe_label": "CWE-416 - CWE-416 Use After Free"
+  }
+}

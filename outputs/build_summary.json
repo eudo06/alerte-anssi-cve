@@ -1,0 +1,20 @@
+{
+  "rows": 125936,
+  "unique_cves": 37287,
+  "unique_bulletins": 3915,
+  "cvss_present": 48213,
+  "epss_present": 124828,
+  "cwe_present": 43761,
+  "by_type": {
+    "Avis": 125769,
+    "Alerte": 167
+  },
+  "by_severity": {
+    "NaN": 77723,
+    "HIGH": 21779,
+    "MEDIUM": 21064,
+    "CRITICAL": 2730,
+    "LOW": 2622,
+    "NONE": 18
+  }
+}

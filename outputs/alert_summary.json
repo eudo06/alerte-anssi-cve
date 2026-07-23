@@ -1,0 +1,15 @@
+{
+  "alerts": 4356,
+  "unique_cves": 2172,
+  "emails": 6,
+  "critical_alerts": 453,
+  "high_alerts": 3903,
+  "by_watchlist": {
+    "Microsoft": 1555,
+    "Linux": 1137,
+    "Google Chrome": 878,
+    "VMware": 446,
+    "Apache / OpenSSL": 328,
+    "Ivanti": 12
+  }
+}

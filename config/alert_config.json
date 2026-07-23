@@ -1,0 +1,92 @@
+{
+  "thresholds": {
+    "min_cvss": 7.0,
+    "min_epss": 0.2,
+    "critical_cvss": 9.0,
+    "critical_epss": 0.8,
+    "max_items_per_email": 8,
+    "lookback_days": 90
+  },
+  "subscribers": [
+    {
+      "name": "Équipe SSI",
+      "email": "equipe.ssi@example.com",
+      "labels": [
+        "Microsoft",
+        "Linux",
+        "Google Chrome",
+        "VMware",
+        "Ivanti",
+        "Apache / OpenSSL"
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "label": "Microsoft",
+      "keywords": [
+        "microsoft",
+        "windows",
+        "exchange",
+        "office",
+        "edge",
+        "azure",
+        "sharepoint"
+      ]
+    },
+    {
+      "label": "Linux",
+      "keywords": [
+        "linux",
+        "red hat",
+        "rhel",
+        "suse",
+        "ubuntu",
+        "debian",
+        "kernel"
+      ]
+    },
+    {
+      "label": "Google Chrome",
+      "keywords": [
+        "google",
+        "chrome",
+        "chromium",
+        "android"
+      ]
+    },
+    {
+      "label": "VMware",
+      "keywords": [
+        "vmware",
+        "vcenter",
+        "tanzu",
+        "esxi",
+        "cloud foundation"
+      ]
+    },
+    {
+      "label": "Ivanti",
+      "keywords": [
+        "ivanti",
+        "connect secure",
+        "policy secure",
+        "pulse secure"
+      ]
+    },
+    {
+      "label": "Apache / OpenSSL",
+      "keywords": [
+        "apache",
+        "openssl",
+        "http server",
+        "tomcat",
+        "struts"
+      ]
+    }
+  ],
+  "mail": {
+    "from_email": "veille.anssi@example.com",
+    "signature": "Équipe de veille cyber"
+  }
+}

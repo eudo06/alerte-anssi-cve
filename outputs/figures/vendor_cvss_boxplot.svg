@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="460" viewBox="0 0 980 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.title { font-size: 22px; font-weight: 700; }
+.subtitle { font-size: 12px; fill: #667085; }
+.axis { stroke: #d0d5dd; stroke-width: 1; }
+.tick { font-size: 11px; fill: #667085; }
+.label { font-size: 12px; }
+.value { font-size: 12px; font-weight: 700; }
+</style>
+<text x="32" y="36" class="title">Dispersion CVSS par vendor</text>
+<text x="32" y="58" class="subtitle">Top vendors avec scores CVSS disponibles</text>
+<line x1="250" y1="438" x2="935" y2="438" class="axis"/>
+<line x1="250.0" y1="77" x2="250.0" y2="438" stroke="#eef2f6"/>
+<text x="250.0" y="462" class="tick" text-anchor="middle">0</text>
+<line x1="387.0" y1="77" x2="387.0" y2="438" stroke="#eef2f6"/>
+<text x="387.0" y="462" class="tick" text-anchor="middle">2</text>
+<line x1="524.0" y1="77" x2="524.0" y2="438" stroke="#eef2f6"/>
+<text x="524.0" y="462" class="tick" text-anchor="middle">4</text>
+<line x1="661.0" y1="77" x2="661.0" y2="438" stroke="#eef2f6"/>
+<text x="661.0" y="462" class="tick" text-anchor="middle">6</text>
+<line x1="798.0" y1="77" x2="798.0" y2="438" stroke="#eef2f6"/>
+<text x="798.0" y="462" class="tick" text-anchor="middle">8</text>
+<line x1="935.0" y1="77" x2="935.0" y2="438" stroke="#eef2f6"/>
+<text x="935.0" y="462" class="tick" text-anchor="middle">10</text>
+<text x="236" y="100" class="label" text-anchor="end">Linux</text>
+<line x1="407.5" y1="96" x2="935.0" y2="96" stroke="#667085" stroke-width="1.4"/>
+<rect x="626.8" y="87" width="157.6" height="18" fill="#dbeafe" stroke="#2563eb"/>
+<line x1="784.3" y1="86" x2="784.3" y2="106" stroke="#1d4ed8" stroke-width="2"/>
+<text x="947" y="100" class="tick">n=9372</text>
+<text x="236" y="134" class="label" text-anchor="end">Microsoft</text>
+<line x1="393.9" y1="130" x2="935.0" y2="130" stroke="#667085" stroke-width="1.4"/>
+<rect x="715.8" y="121" width="68.5" height="18" fill="#dbeafe" stroke="#2563eb"/>
+<line x1="784.3" y1="120" x2="784.3" y2="140" stroke="#1d4ed8" stroke-width="2"/>
+<text x="947" y="134" class="tick">n=4145</text>
+<text x="236" y="168" class="label" text-anchor="end">Google</text>
+<line x1="380.1" y1="164" x2="935.0" y2="164" stroke="#667085" stroke-width="1.4"/>
+<rect x="695.2" y="155" width="157.6" height="18" fill="#dbeafe" stroke="#2563eb"/>
+<line x1="818.6" y1="154" x2="818.6" y2="174" stroke="#1d4ed8" stroke-width="2"/>
+<text x="947" y="168" class="tick">n=4017</text>
+<text x="236" y="202" class="label" text-anchor="end">Oracle Corporation</text>
+<line x1="373.3" y1="198" x2="935.0" y2="198" stroke="#667085" stroke-width="1.4"/>
+<rect x="578.8" y="189" width="75.4" height="18" fill="#dbeafe" stroke="#2563eb"/>
+<line x1="585.7" y1="188" x2="585.7" y2="208" stroke="#1d4ed8" stroke-width="2"/>
+<text x="947" y="202" class="tick">n=2920</text>
+<text x="236" y="236" class="label" text-anchor="end">Red Hat</text>
+<line x1="400.7" y1="232" x2="935.0" y2="232" stroke="#667085" stroke-width="1.4"/>
+<rect x="626.8" y="223" width="130.1" height="18" fill="#dbeafe" stroke="#2563eb"/>
+<line x1="695.2" y1="222" x2="695.2" y2="242" stroke="#1d4ed8" stroke-width="2"/>
+<text x="947" y="236" class="tick">n=2105</text>
+<text x="236" y="270" class="label" text-anchor="end">Apple</text>
+<line x1="387.0" y1="266" x2="935.0" y2="266" stroke="#667085" stroke-width="1.4"/>
+<rect x="626.8" y="257" width="157.6" height="18" fill="#dbeafe" stroke="#2563eb"/>
+<line x1="695.2" y1="256" x2="695.2" y2="276" stroke="#1d4ed8" stroke-width="2"/>
+<text x="947" y="270" class="tick">n=1421</text>
+<text x="236" y="304" class="label" text-anchor="end">Mozilla</text>
+<line x1="435.0" y1="300" x2="935.0" y2="300" stroke="#667085" stroke-width="1.4"/>
+<rect x="695.2" y="291" width="157.6" height="18" fill="#dbeafe" stroke="#2563eb"/>
+<line x1="763.8" y1="290" x2="763.8" y2="310" stroke="#1d4ed8" stroke-width="2"/>
+<text x="947" y="304" class="tick">n=919</text>
+<text x="236" y="338" class="label" text-anchor="end">Apache Software Foundation</text>
+<line x1="462.4" y1="334" x2="935.0" y2="334" stroke="#667085" stroke-width="1.4"/>
+<rect x="695.2" y="325" width="130.2" height="18" fill="#dbeafe" stroke="#2563eb"/>
+<line x1="763.8" y1="324" x2="763.8" y2="344" stroke="#1d4ed8" stroke-width="2"/>
+<text x="947" y="338" class="tick">n=817</text>
+<text x="236" y="372" class="label" text-anchor="end">IBM</text>
+<line x1="387.0" y1="368" x2="935.0" y2="368" stroke="#667085" stroke-width="1.4"/>
+<rect x="613.0" y="359" width="123.3" height="18" fill="#dbeafe" stroke="#2563eb"/>
+<line x1="667.8" y1="358" x2="667.8" y2="378" stroke="#1d4ed8" stroke-width="2"/>
+<text x="947" y="372" class="tick">n=807</text>
+<text x="236" y="406" class="label" text-anchor="end">Go standard library</text>
+<line x1="421.2" y1="402" x2="921.3" y2="402" stroke="#667085" stroke-width="1.4"/>
+<rect x="613.0" y="393" width="150.7" height="18" fill="#dbeafe" stroke="#2563eb"/>
+<line x1="695.2" y1="392" x2="695.2" y2="412" stroke="#1d4ed8" stroke-width="2"/>
+<text x="947" y="406" class="tick">n=782</text>
+</svg>

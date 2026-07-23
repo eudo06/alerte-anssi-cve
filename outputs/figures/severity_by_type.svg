@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="350" viewBox="0 0 980 350">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.title { font-size: 22px; font-weight: 700; }
+.subtitle { font-size: 12px; fill: #667085; }
+.axis { stroke: #d0d5dd; stroke-width: 1; }
+.tick { font-size: 11px; fill: #667085; }
+.label { font-size: 12px; }
+.value { font-size: 12px; font-weight: 700; }
+</style>
+<text x="32" y="36" class="title">Sévérité par type de bulletin</text>
+<text x="32" y="58" class="subtitle">Comparaison des avis et alertes apres enrichissement CVSS</text>
+<text x="170" y="122" class="label" text-anchor="end">Alerte</text>
+<rect x="190.0" y="95" width="248.4" height="42" fill="#b42318"/>
+<text x="314.2" y="122" class="tick" text-anchor="middle" fill="#fff">61</text>
+<rect x="438.4" y="95" width="166.9" height="42" fill="#d92d20"/>
+<text x="521.9" y="122" class="tick" text-anchor="middle" fill="#fff">41</text>
+<rect x="605.3" y="95" width="52.9" height="42" fill="#f79009"/>
+<text x="631.8" y="122" class="tick" text-anchor="middle" fill="#fff">13</text>
+<rect x="658.3" y="95" width="8.1" height="42" fill="#12b76a"/>
+<rect x="666.4" y="95" width="203.6" height="42" fill="#98a2b3"/>
+<text x="768.2" y="122" class="tick" text-anchor="middle" fill="#fff">50</text>
+<text x="884" y="122" class="value">167</text>
+<text x="170" y="204" class="label" text-anchor="end">Avis</text>
+<rect x="190.0" y="177" width="14.4" height="42" fill="#b42318"/>
+<rect x="204.4" y="177" width="117.5" height="42" fill="#d92d20"/>
+<text x="263.2" y="204" class="tick" text-anchor="middle" fill="#fff">21 738</text>
+<rect x="322.0" y="177" width="113.8" height="42" fill="#f79009"/>
+<text x="378.9" y="204" class="tick" text-anchor="middle" fill="#fff">21 051</text>
+<rect x="435.8" y="177" width="14.2" height="42" fill="#12b76a"/>
+<rect x="449.9" y="177" width="0.1" height="42" fill="#667085"/>
+<rect x="450.0" y="177" width="420.0" height="42" fill="#98a2b3"/>
+<text x="660.0" y="204" class="tick" text-anchor="middle" fill="#fff">77 673</text>
+<text x="884" y="204" class="value">125 769</text>
+<rect x="220" y="295" width="14" height="14" fill="#b42318"/>
+<text x="240" y="307" class="tick">CRITICAL</text>
+<rect x="355" y="295" width="14" height="14" fill="#d92d20"/>
+<text x="375" y="307" class="tick">HIGH</text>
+<rect x="490" y="295" width="14" height="14" fill="#f79009"/>
+<text x="510" y="307" class="tick">MEDIUM</text>
+<rect x="625" y="295" width="14" height="14" fill="#12b76a"/>
+<text x="645" y="307" class="tick">LOW</text>
+<rect x="760" y="295" width="14" height="14" fill="#667085"/>
+<text x="780" y="307" class="tick">NONE</text>
+<rect x="895" y="295" width="14" height="14" fill="#98a2b3"/>
+<text x="915" y="307" class="tick">Non renseigné</text>
+</svg>

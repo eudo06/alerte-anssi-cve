@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="315" viewBox="0 0 980 315">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.title { font-size: 22px; font-weight: 700; }
+.subtitle { font-size: 12px; fill: #667085; }
+.axis { stroke: #d0d5dd; stroke-width: 1; }
+.tick { font-size: 11px; fill: #667085; }
+.label { font-size: 12px; }
+.value { font-size: 12px; font-weight: 700; }
+</style>
+<text x="32" y="36" class="title">Répartition par sévérité CVSS</text>
+<text x="32" y="58" class="subtitle">Les valeurs non renseignées correspondent aux CVE sans score exploitable dans MITRE</text>
+<text x="196" y="106" class="label" text-anchor="end">CRITICAL</text>
+<rect x="210" y="88" width="23.7" height="26" rx="3" fill="#d92d20"/>
+<text x="241.70919804948343" y="106" class="value">2 730</text>
+<text x="196" y="141" class="label" text-anchor="end">HIGH</text>
+<rect x="210" y="123" width="189.1" height="26" rx="3" fill="#d92d20"/>
+<text x="407.14381843212436" y="141" class="value">21 779</text>
+<text x="196" y="176" class="label" text-anchor="end">MEDIUM</text>
+<rect x="210" y="158" width="182.9" height="26" rx="3" fill="#d92d20"/>
+<text x="400.93426656202155" y="176" class="value">21 064</text>
+<text x="196" y="211" class="label" text-anchor="end">LOW</text>
+<rect x="210" y="193" width="22.8" height="26" rx="3" fill="#d92d20"/>
+<text x="240.77125175302035" y="211" class="value">2 622</text>
+<text x="196" y="246" class="label" text-anchor="end">NONE</text>
+<rect x="210" y="228" width="0.2" height="26" rx="3" fill="#d92d20"/>
+<text x="218.15632438274383" y="246" class="value">18</text>
+<text x="196" y="281" class="label" text-anchor="end">Non renseigné</text>
+<rect x="210" y="263" width="675.0" height="26" rx="3" fill="#d92d20"/>
+<text x="893.0" y="281" class="value">77 723</text>
+</svg>

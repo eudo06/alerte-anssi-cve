@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="430" viewBox="0 0 980 430">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.title { font-size: 22px; font-weight: 700; }
+.subtitle { font-size: 12px; fill: #667085; }
+.axis { stroke: #d0d5dd; stroke-width: 1; }
+.tick { font-size: 11px; fill: #667085; }
+.label { font-size: 12px; }
+.value { font-size: 12px; font-weight: 700; }
+</style>
+<text x="32" y="36" class="title">Clusters non supervisés : risque moyen</text>
+<text x="32" y="58" class="subtitle">Position : CVSS moyen / EPSS moyen, taille : nombre de CVE dans le cluster</text>
+<line x1="95" y1="346" x2="915" y2="346" class="axis"/>
+<line x1="95" y1="86" x2="95" y2="346" class="axis"/>
+<circle cx="702.0" cy="336.6" r="30.1" fill="#2563eb" opacity="0.35" stroke="#1d4ed8"/>
+<text x="702.0" y="341.6" class="value" text-anchor="middle">C0</text>
+<circle cx="601.3" cy="344.6" r="31.1" fill="#2563eb" opacity="0.35" stroke="#1d4ed8"/>
+<text x="601.3" y="349.6" class="value" text-anchor="middle">C1</text>
+<circle cx="634.1" cy="337.1" r="44.0" fill="#2563eb" opacity="0.35" stroke="#1d4ed8"/>
+<text x="634.1" y="342.1" class="value" text-anchor="middle">C2</text>
+<circle cx="627.8" cy="344.4" r="31.9" fill="#2563eb" opacity="0.35" stroke="#1d4ed8"/>
+<text x="627.8" y="349.4" class="value" text-anchor="middle">C3</text>
+<circle cx="688.3" cy="345.5" r="37.3" fill="#2563eb" opacity="0.35" stroke="#1d4ed8"/>
+<text x="688.3" y="350.5" class="value" text-anchor="middle">C4</text>
+<circle cx="660.1" cy="344.4" r="27.0" fill="#2563eb" opacity="0.35" stroke="#1d4ed8"/>
+<text x="660.1" y="349.4" class="value" text-anchor="middle">C5</text>
+<text x="95.0" y="374" class="tick" text-anchor="middle">0</text>
+<text x="259.0" y="374" class="tick" text-anchor="middle">2</text>
+<text x="423.0" y="374" class="tick" text-anchor="middle">4</text>
+<text x="587.0" y="374" class="tick" text-anchor="middle">6</text>
+<text x="751.0" y="374" class="tick" text-anchor="middle">8</text>
+<text x="915.0" y="374" class="tick" text-anchor="middle">10</text>
+<text x="85" y="350.0" class="tick" text-anchor="end">0.0</text>
+<text x="85" y="298.0" class="tick" text-anchor="end">0.2</text>
+<text x="85" y="246.0" class="tick" text-anchor="end">0.4</text>
+<text x="85" y="194.0" class="tick" text-anchor="end">0.6</text>
+<text x="85" y="142.0" class="tick" text-anchor="end">0.8</text>
+<text x="85" y="90.0" class="tick" text-anchor="end">1.0</text>
+<text x="505.0" y="408" class="label" text-anchor="middle">CVSS moyen</text>
+<text x="24" y="216.0" class="label" transform="rotate(-90 24 216.0)" text-anchor="middle">EPSS moyen</text>
+</svg>

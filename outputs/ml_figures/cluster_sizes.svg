@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="315" viewBox="0 0 980 315">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.title { font-size: 22px; font-weight: 700; }
+.subtitle { font-size: 12px; fill: #667085; }
+.axis { stroke: #d0d5dd; stroke-width: 1; }
+.tick { font-size: 11px; fill: #667085; }
+.label { font-size: 12px; }
+.value { font-size: 12px; font-weight: 700; }
+</style>
+<text x="32" y="36" class="title">Taille des clusters non supervisés</text>
+<text x="32" y="58" class="subtitle">Clustering TF-IDF + k-means sur un échantillon de CVE uniques</text>
+<text x="246" y="106" class="label" text-anchor="end">C0 - windows</text>
+<rect x="260" y="88" width="200.4" height="26" rx="3" fill="#7c3aed"/>
+<text x="468.357402471529" y="106" class="value">1 323</text>
+<text x="246" y="141" class="label" text-anchor="end">C1 - suse</text>
+<rect x="260" y="123" width="223.2" height="26" rx="3" fill="#7c3aed"/>
+<text x="491.22510298037315" y="141" class="value">1 474</text>
+<text x="246" y="176" class="label" text-anchor="end">C2 - tanzu</text>
+<rect x="260" y="158" width="625.0" height="26" rx="3" fill="#7c3aed"/>
+<text x="893.0" y="176" class="value">4 127</text>
+<text x="246" y="211" class="label" text-anchor="end">C3 - android</text>
+<rect x="260" y="193" width="241.1" height="26" rx="3" fill="#7c3aed"/>
+<text x="509.09522655682093" y="211" class="value">1 592</text>
+<text x="246" y="246" class="label" text-anchor="end">C4 - linux</text>
+<rect x="260" y="228" width="390.1" height="26" rx="3" fill="#7c3aed"/>
+<text x="658.1138841773685" y="246" class="value">2 576</text>
+<text x="246" y="281" class="label" text-anchor="end">C5 - chrome</text>
+<rect x="260" y="263" width="137.5" height="26" rx="3" fill="#7c3aed"/>
+<text x="405.50908650351346" y="281" class="value">908</text>
+</svg>

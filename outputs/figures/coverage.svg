@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="350" viewBox="0 0 980 350">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.title { font-size: 22px; font-weight: 700; }
+.subtitle { font-size: 12px; fill: #667085; }
+.axis { stroke: #d0d5dd; stroke-width: 1; }
+.tick { font-size: 11px; fill: #667085; }
+.label { font-size: 12px; }
+.value { font-size: 12px; font-weight: 700; }
+</style>
+<text x="32" y="36" class="title">Taux de couverture des champs clefs</text>
+<text x="32" y="58" class="subtitle">Pourcentage de lignes renseignées dans le CSV consolidé</text>
+<text x="196" y="106" class="label" text-anchor="end">CVSS</text>
+<rect x="210" y="88" width="260.7" height="26" rx="3" fill="#344054"/>
+<text x="478.6776110795158" y="106" class="value">38</text>
+<text x="196" y="141" class="label" text-anchor="end">EPSS</text>
+<rect x="210" y="123" width="674.9" height="26" rx="3" fill="#344054"/>
+<text x="892.9188981360588" y="141" class="value">99</text>
+<text x="196" y="176" class="label" text-anchor="end">CWE</text>
+<rect x="210" y="158" width="236.6" height="26" rx="3" fill="#344054"/>
+<text x="454.60657786179445" y="176" class="value">35</text>
+<text x="196" y="211" class="label" text-anchor="end">Vendor MITRE</text>
+<rect x="210" y="193" width="612.5" height="26" rx="3" fill="#344054"/>
+<text x="830.454242528616" y="211" class="value">90</text>
+<text x="196" y="246" class="label" text-anchor="end">Produit MITRE</text>
+<rect x="210" y="228" width="640.2" height="26" rx="3" fill="#344054"/>
+<text x="858.1856732055462" y="246" class="value">94</text>
+<text x="196" y="281" class="label" text-anchor="end">Vendor ANSSI</text>
+<rect x="210" y="263" width="675.0" height="26" rx="3" fill="#344054"/>
+<text x="893.0" y="281" class="value">99</text>
+<text x="196" y="316" class="label" text-anchor="end">Produit ANSSI</text>
+<rect x="210" y="298" width="508.9" height="26" rx="3" fill="#344054"/>
+<text x="726.9250098123243" y="316" class="value">75</text>
+</svg>

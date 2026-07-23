@@ -1,0 +1,16 @@
+{
+  "unique_cves": 37287,
+  "supervised_rows": 23985,
+  "target": "cvss_score >= 7",
+  "model": "Multinomial NB enrichi",
+  "accuracy": 0.7024683122081388,
+  "balanced_accuracy": 0.7033375475322435,
+  "precision": 0.7278745644599303,
+  "recall": 0.675614489003881,
+  "f1": 0.7007715531700772,
+  "macro_f1": 0.7024587450759175,
+  "baseline_accuracy": 0.5156771180787192,
+  "baseline_balanced_accuracy": 0.5,
+  "clusters": 6,
+  "cluster_sample_size": 12000
+}
